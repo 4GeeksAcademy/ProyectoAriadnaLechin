@@ -12,6 +12,7 @@
 | **memory-bank/** | Documentación para agentes IA: projectbrief.md, techContext.md, progress.md | ✅ Este documento |
 | **AGENTS.md** | Instrucciones para el agente de código: lectura inicial, flujo de commits, restricciones, rutas de código | ✅ Completo |
 | **.agents/rules/ubicacion-y-estructura.md** | Regla sobre ubicación de código, no crear apps paralelas, respeto de estructura | ✅ Completo |
+| **.agents/skills/actualizar-progreso/SKILL.md** | Primera skill: registra avance en memory-bank/progress.md tras completar una tarea | ✅ Completo |
 
 ---
 
