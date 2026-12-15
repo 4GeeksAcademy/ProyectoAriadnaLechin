@@ -14,13 +14,13 @@ Esta regla garantiza que todo código de producto vive en el lugar correcto del 
 
 ## Regla 1: Leer el README de la Carpeta Destino Antes de Crear Algo
 
-**Obligatorio:** Antes de crear un archivo nuevo en cualquier carpeta, **lee el `README.es.md` de esa carpeta**.
+**Obligatorio:** Antes de crear un archivo nuevo en cualquier carpeta, **lee el `README.md` o `README.es.md` de esa carpeta**.
 
 Dónde está:
-- Para trabajar en `/uis/website/` → lee `uis/website/README.es.md`
-- Para trabajar en `/services/` → lee `services/README.es.md`
-- Para trabajar en `/agents/` → lee `agents/README.es.md`
-- Para trabajar en `/data/` → lee `data/raw/README.es.md`, `data/pipelines/README.es.md`, etc.
+- Para trabajar en `/uis/website/` → lee `uis/website/README.md` (o `README.es.md` si existe)
+- Para trabajar en `/services/` → lee `services/README.md` (o `README.es.md` si existe)
+- Para trabajar en `/agents/` → lee `agents/README.md` (o `README.es.md` si existe)
+- Para trabajar en `/data/` → lee `data/raw/README.md`, `data/pipelines/README.md`, etc. (o `.es.md` si existe)
 
 Qué contiene cada README:
 - Responsabilidad de la carpeta (qué va ahí, qué no)
@@ -29,7 +29,7 @@ Qué contiene cada README:
 - Cómo ejecutar, testear, desplegar
 - Integración con otras capas
 
-**Si el README no existe:** Crea uno siguiendo la plantilla de la raíz (`README.es.md` + `README.md`).
+**Si el README no existe:** Crea uno siguiendo la plantilla de la raíz (`README.md` + `README.es.md`).
 
 ---
 
@@ -115,7 +115,7 @@ agents/onboarding-agent/     ← otro agente
 - Si estás creando **un agente IA que resuelve un problema de TrackFlow** → va en `/agents/`
 
 **Ejemplos:**
-- ".agents/AGENTS.md" → instrucciones del agente ✅
+- "AGENTS.md (en la raíz)" → instrucciones del agente ✅
 - ".agents/rules/ubicacion.md" → reglas que el agente debe seguir ✅
 - ".agents/skills/data-analysis/SKILL.md" → capacidad que el agente usa ✅
 - "/agents/support-agent/main.py" → agente que responde soportes de TrackFlow ✅
@@ -149,13 +149,13 @@ Antes de crear una carpeta nueva (ej: `services/inventory/`, `agents/returns-age
 Úsalo cada vez que vayas a crear un archivo o carpeta:
 
 ```
-☐ Leí el README.es.md de la carpeta destino
+☐ Leí el README.md o README.es.md de la carpeta destino
 ☐ Consulté la tabla "Dónde va el código" en techContext.md
 ☐ Verifiqué que la ruta está permitida (no es una "app paralela")
 ☐ Respeta la separación .agents/ vs /agents
 ☐ La carpeta está documentada (en README o techContext)
 ☐ No hay otra carpeta similar (ej: no crear website-v2 si ya existe website)
-☐ Si es una carpeta nueva, creo un README.es.md + README.md en ella
+☐ Si es una carpeta nueva, creo un README.md + README.es.md en ella (prioridad a README.md)
 ```
 
 ---

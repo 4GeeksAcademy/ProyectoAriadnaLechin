@@ -52,12 +52,12 @@ Lee todos los archivos `.md` en `.agents/rules/`:
 **Propósito:** Seguir convenciones de código y estructura esperadas.
 
 ### Paso 5: Lee el README de tu Carpeta de Trabajo (3 min)
-Archivo: `README.es.md` de la carpeta donde trabajarás
+Archivo: `README.es.md` o `README.md` de la carpeta donde trabajarás
 
 Ejemplos:
-- Si trabajas en `/uis/website/`, lee `uis/website/README.es.md`
-- Si trabajas en `/services/`, lee `services/README.es.md`
-- Si trabajas en `/agents/`, lee `agents/README.es.md`
+- Si trabajas en `/uis/website/`, lee `uis/website/README.md` (o `README.es.md` si existe)
+- Si trabajas en `/services/`, lee `services/README.md` (o `README.es.md` si existe)
+- Si trabajas en `/agents/`, lee `agents/README.md` (o `README.es.md` si existe)
 
 Cada README contiene:
 - Responsabilidad de la carpeta
@@ -83,14 +83,14 @@ Ejecuta:
 git branch
 ```
 
-**Debe mostrar:** `* memory-bank`
+**Debe mostrar:** `* <rama-actual>` (cualquier rama excepto main)
 
-Si no estás en `memory-bank`, detén el trabajo y cambio de rama:
+Si estás en `main`, detén el trabajo y cambia de rama:
 ```bash
-git checkout memory-bank
+git checkout <nombre-de-la-rama-de-la-tarea>
 ```
 
-**Por qué:** Todos los cambios de este hito van en la rama `memory-bank` hasta que hagamos PR a `main`.
+**Por qué:** Nunca trabajas directamente en `main` (es la rama de producción). Siempre usas una rama de tarea, confirmando que sea la rama correcta para lo que haces ahora.
 
 ### Paso 2: Revisa los Cambios
 Ejecuta:
