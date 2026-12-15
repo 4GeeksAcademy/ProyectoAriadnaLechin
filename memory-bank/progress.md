@@ -10,6 +10,8 @@
 | **company-choice.md** | Propuesta inicial de agentes por departamento y flujos de producto | ✅ Completo |
 | **Hito 1: Web Pública** | `uis/website/` con marca, textos y rutas según BRIEFING (fusionada en main) | ✅ Hito 1 cerrado |
 | **memory-bank/** | Documentación para agentes IA: projectbrief.md, techContext.md, progress.md | ✅ Este documento |
+| **AGENTS.md** | Instrucciones para el agente de código: lectura inicial, flujo de commits, restricciones, rutas de código | ✅ Completo |
+| **.agents/rules/ubicacion-y-estructura.md** | Regla sobre ubicación de código, no crear apps paralelas, respeto de estructura | ✅ Completo |
 
 ---
 
@@ -17,8 +19,6 @@
 
 | Entregable | Descripción | Dependencia |
 |--|--|--|
-| **.agents/AGENTS.md** | Instrucciones para el agente de código: qué leer primero, pasos antes de cada commit, qué no tocar sin confirmar previamente | Anterior |
-| **.agents/rules/** | Archivo(s) con reglas de código: naming conventions, estructura, testing, logging, documentación | Anterior |
 | **.agents/skills/<nombre>/SKILL.md** | Primera skill piloto: descripción, cuándo usarla, ejemplos, expected inputs/outputs | Anterior |
 | **PR de este hito a main** | Merge de la rama memory-bank con toda la documentación del hito (Ingeniería IA) | Anterior + todas las anteriores |
 
